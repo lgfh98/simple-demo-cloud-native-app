@@ -55,6 +55,28 @@ docker compose down
 
 ```
 
+**Para ver las imagenes:**
+
+El comando de Spring Boot no te deja un archivo suelto en una carpeta. Lo que hace es compilar tu aplicación, empaquetarla usando los Buildpacks que mencionamos antes, y entregarla directamente al motor de Docker (el Docker Daemon) que está corriendo en el fondo de tu máquina
+
+```bash
+docker images
+
+```
+
+**Ver lo que está en ejecución (Los Contenedores Vivos):**
+
+```bash
+docker ps
+
+```
+
+**Ver todo incluso lo apagado**
+
+```bash
+docker ps -a
+```
+
 ---
 
 ### Los Conceptos (con Analogías)
